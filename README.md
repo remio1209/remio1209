@@ -4,6 +4,6 @@
 - I'm currently a Master Diagnostic Technician for Toyota
 - I’m into homelabing. I am constantly striving to learm more everyday.
 - Knowledge can be very powerful and also cause problems. Choose wisely.
-- How to reach me: Email: josh@joshuaweaver.org
+- How to reach me: Email: joshweaver0805@gmail.com
 - Be nice to your mechanic. It means more than you realize.
-- https://links.joshuaweaver.org/
+- https://links.joshuaweaver.net
