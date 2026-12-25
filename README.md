@@ -1,9 +1,9 @@
 - Hi, my name is Joshua Weaver
-- I have 30 years experience as a technician.
-- I'm currently a ASE Advanced Level Master Automobile Technician
-- I'm currently a Master Diagnostic Technician for Toyota
-- I’m into homelabing. I am constantly striving to learm more everyday.
+- I have 30 years of experience as a technician.
+- I'm an ASE Master Automobile Technician.
+- I'm currently a Master Diagnostic Technician for Toyota.
+- I'm into homelabbing, and I'm always working to learn more every day.
 - Knowledge can be very powerful and also cause problems. Choose wisely.
-- How to reach me: Email: joshweaver0805@gmail.com
+- How to reach me: info@joshuaweaver.net
 - Be nice to your mechanic. It means more than you realize.
 - https://links.joshuaweaver.net
